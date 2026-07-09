@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>BloomBox</title>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&family=Great+Vibes&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #fdf8f4;
+        }
+
+        .logo-font {
+            font-family: 'Great Vibes', cursive;
+        }
+
+        .title-font {
+            font-family: 'Playfair Display', serif;
+        }
+    </style>
+
+</head>
+
+<body class="bg-[#fffaf6] text-[#4d3b36]">
+
+    <!-- CONTAINER -->
+    <div class="w-full min-h-screen bg-[#fffaf6]">
+
+        <!-- NAVBAR -->
+        <nav
+            class="flex items-center justify-between px-10 py-6 border-b border-[#efe5de] sticky top-0 bg-[#fffaf6] z-50">
+
+            <!-- Logo -->
+            <a href="index.html">
+
+                <div>
+                    <h1 class="logo-font text-[48px] leading-none text-[#5f4a43] hover:text-[#d89b92] transition">
+                        BloomBox
+                    </h1>
+
+                    <p class="text-[10px] text-[#a08d84] mt-1">
+                        Custom Gift for Every Special Moment
+                    </p>
+                </div>
+
+            </a>
+
+            <!-- Menu -->
+            <ul class="flex items-center gap-10 text-[14px] text-[#4d3b36]">
+
+                <li>
+                    <a href="index.html" class="text-[#d89b92] font-medium">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="about.html" class="hover:text-[#d89b92] transition">
+                        About Us
+                    </a>
+                </li>
+
+                <li>
+                    <a href="catalog.html" class="hover:text-[#d89b92] transition">
+                        Catalog
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contact.html" class="hover:text-[#d89b92] transition">
+                        Contact
+                    </a>
+                </li>
+
+            </ul>
+
+            <!-- Icons -->
+            <div class="flex items-center gap-5 text-[#5f4a43] text-[18px]">
+
+                <!-- Search -->
+                <a href="catalog.html">
+                    <i class="fa-solid fa-magnifying-glass cursor-pointer hover:text-[#d89b92] transition"></i>
+                </a>
+
+                <!-- Shopping -->
+                <a href="contact.html">
+                    <i class="fa-solid fa-bag-shopping cursor-pointer hover:text-[#d89b92] transition"></i>
+                </a>
+
+            </div>
+
+        </nav>
+
+        <!-- HERO SECTION -->
+        <section class="relative overflow-visible">
+
+            <div class="flex items-center justify-between px-14 pt-14 pb-24">
+
+                <!-- LEFT -->
+                <div class="w-1/2">
+
+                    <h1 class="logo-font text-[110px] leading-none text-[#1f1b1a]">
+                        BloomBox
+                    </h1>
+
+                    <h2 class="title-font text-[54px] leading-[70px] mt-2 text-[#2d2421]">
+                        Custom Gift for <br>
+                        Every Special Moment
+                    </h2>
+
+                    <p class="mt-6 text-[#7b6d67] text-[17px] leading-8 w-[520px]">
+                        Handmade custom gift box dengan konsep
+                        mix and match. Pilih isi hadiah sesuai
+                        keinginanmu untuk orang tersayang.
+                    </p>
+
+                    <!-- BUTTON -->
+                    <div class="flex gap-5 mt-10">
+                        <a href="contact.html"
+                            class="bg-[#d99891] hover:bg-[#ca8882] transition duration-300 text-white px-8 py-4 rounded-xl text-[14px] font-medium shadow-sm inline-block">
+                            ORDER NOW
+                        </a>
+                        <a href="catalog.html"
+                            class="border border-[#d99891] text-[#b57c74] hover:bg-[#fff1ef] transition duration-300 px-8 py-4 rounded-xl text-[14px] font-medium inline-block">
+                            VIEW CATALOG
+                        </a>
+                    </div>
+
+                </div>
+
+                <!-- RIGHT -->
+                <div class="w-1/2 flex justify-end">
+
+                    <div class="relative">
+
+                        <!-- Background Blur -->
+                        <div
+                            class="absolute -top-8 -right-8 w-[550px] h-[550px] bg-[#f3e1d7] rounded-full blur-3xl opacity-50 pointer-events-none">
+                        </div>
+
+                        <!-- Main Image -->
+                        <img src="images/giftbox.png" alt="Gift Box"
+                            class="relative z-10 w-[650px] rounded-bl-[120px] rounded-tr-[30px] rounded-br-[30px] rounded-tl-[30px] object-cover shadow-xl hover:scale-[1.02] transition duration-500" />
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Bottom Curve -->
+            <div class="absolute bottom-0 left-0 w-full pointer-events-none">
+
+                <svg viewBox="0 0 1440 170" class="w-full">
+                    <path fill="#fffaf6"
+                        d="M0,96L80,90.7C160,85,320,75,480,80C640,85,800,107,960,112C1120,117,1280,107,1360,101.3L1440,96L1440,170L1360,170C1280,170,1120,170,960,170C800,170,640,170,480,170C320,170,160,170,80,170L0,170Z">
+                    </path>
+                </svg>
+
+            </div>
+
+        </section>
+
+        <!-- FEATURES -->
+        <section class="grid grid-cols-5 gap-5 px-14 py-10 bg-[#fffaf6]">
+
+            <div class="flex items-center gap-3 hover:translate-y-[-3px] transition">
+
+                <div
+                    class="w-11 h-11 rounded-full border border-[#efc9c2] flex items-center justify-center text-[#d99891]">
+                    <i class="fa-regular fa-heart"></i>
+                </div>
+
+                <div>
+                    <h3 class="text-[13px] font-medium">
+                        Handmade
+                    </h3>
+
+                    <p class="text-[12px] text-[#8b7a73]">
+                        With Love
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="flex items-center gap-3 hover:translate-y-[-3px] transition">
+
+                <div
+                    class="w-11 h-11 rounded-full border border-[#efc9c2] flex items-center justify-center text-[#d99891]">
+                    <i class="fa-solid fa-gift"></i>
+                </div>
+
+                <div>
+                    <h3 class="text-[13px] font-medium">
+                        Custom Sesuai
+                    </h3>
+
+                    <p class="text-[12px] text-[#8b7a73]">
+                        Keinginan
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="flex items-center gap-3 hover:translate-y-[-3px] transition">
+
+                <div
+                    class="w-11 h-11 rounded-full border border-[#efc9c2] flex items-center justify-center text-[#d99891]">
+                    <i class="fa-solid fa-box"></i>
+                </div>
+
+                <div>
+                    <h3 class="text-[13px] font-medium">
+                        Banyak Pilihan
+                    </h3>
+
+                    <p class="text-[12px] text-[#8b7a73]">
+                        Produk
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="flex items-center gap-3 hover:translate-y-[-3px] transition">
+
+                <div
+                    class="w-11 h-11 rounded-full border border-[#efc9c2] flex items-center justify-center text-[#d99891]">
+                    <i class="fa-solid fa-ribbon"></i>
+                </div>
+
+                <div>
+                    <h3 class="text-[13px] font-medium">
+                        Pengemasan
+                    </h3>
+
+                    <p class="text-[12px] text-[#8b7a73]">
+                        Aesthetic
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="flex items-center gap-3 hover:translate-y-[-3px] transition">
+
+                <div
+                    class="w-11 h-11 rounded-full border border-[#efc9c2] flex items-center justify-center text-[#d99891]">
+                    <i class="fa-regular fa-calendar"></i>
+                </div>
+
+                <div>
+                    <h3 class="text-[13px] font-medium">
+                        Cocok untuk
+                    </h3>
+
+                    <p class="text-[12px] text-[#8b7a73]">
+                        Semua Momen
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CATEGORY -->
+        <section class="px-14 pb-16">
+
+            <!-- Title -->
+            <div class="text-center">
+
+                <h2 class="title-font text-[42px] text-[#2d2421]">
+                    Kategori Produk
+                </h2>
+
+            </div>
+
+            <!-- Card -->
+            <div class="grid grid-cols-4 gap-8 mt-12">
+
+                <!-- CARD 1 -->
+                <a href="catalog.html" class="text-center group">
+
+                    <div class="bg-[#f7ede7] rounded-[20px] overflow-hidden">
+
+                        <img src="images/giftbox1.png" alt=""
+                            class="w-full h-[240px] object-cover group-hover:scale-105 transition duration-300" />
+
+                    </div>
+
+                    <h3 class="mt-4 text-[17px] font-medium group-hover:text-[#d99891] transition">
+                        Gift Box
+                    </h3>
+
+                    <p class="text-[#8b7a73] text-[14px] mt-1">
+                        Mulai dari Rp50.000
+                    </p>
+
+                </a>
+
+                <!-- CARD 2 -->
+                <a href="catalog.html" class="text-center group">
+
+                    <div class="bg-[#f7ede7] rounded-[20px] overflow-hidden">
+
+                        <img src="images/bungaMatahari.png" alt=""
+                            class="w-full h-[240px] object-cover group-hover:scale-105 transition duration-300" />
+
+                    </div>
+
+                    <h3 class="mt-4 text-[17px] font-medium group-hover:text-[#d99891] transition">
+                        Bucket Bunga
+                    </h3>
+
+                    <p class="text-[#8b7a73] text-[14px] mt-1">
+                        Mulai dari Rp25.000
+                    </p>
+
+                </a>
+
+                <!-- CARD 3 -->
+                <a href="catalog.html" class="text-center group">
+
+                    <div class="bg-[#f7ede7] rounded-[20px] overflow-hidden">
+
+                        <img src="images/gelang1.png" alt=""
+                            class="w-full h-[240px] object-cover group-hover:scale-105 transition duration-300" />
+
+                    </div>
+
+                    <h3 class="mt-4 text-[17px] font-medium group-hover:text-[#d99891] transition">
+                        Gelang Handmade
+                    </h3>
+
+                    <p class="text-[#8b7a73] text-[14px] mt-1">
+                        Mulai dari Rp10.000
+                    </p>
+
+                </a>
+
+                <!-- CARD 4 -->
+                <a href="catalog.html" class="text-center group">
+
+                    <div class="bg-[#f7ede7] rounded-[20px] overflow-hidden">
+
+                        <img src="images/strapBagcharm.png" alt=""
+                            class="w-full h-[240px] object-cover group-hover:scale-105 transition duration-300" />
+
+                    </div>
+
+                    <h3 class="mt-4 text-[17px] font-medium group-hover:text-[#d99891] transition">
+                        Phone Strap & Bag Charm
+                    </h3>
+
+                    <p class="text-[#8b7a73] text-[14px] mt-1">
+                        Mulai dari Rp15.000
+                    </p>
+
+                </a>
+
+            </div>
+
+            <!-- BUTTON -->
+            <div class="flex justify-center mt-12">
+
+                <a href="catalog.html"
+                    class="bg-[#d99891] hover:bg-[#ca8882] transition text-white px-10 py-4 rounded-xl text-[14px] font-medium inline-block">
+                    LIHAT SEMUA PRODUK
+                </a>
+
+            </div>
+
+        </section>
+
+    </div>
+
+</body>
+
+</html>
