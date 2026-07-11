@@ -43,21 +43,21 @@
 <body class="text-[#4d3b36]">
 
     <!-- CONTAINER -->
-    <div class="w-full min-h-screen bg-[#fffaf6]">
+    <div class="w-full min-h-screen bg-[#fffaf6] overflow-x-hidden">
 
         <!-- NAVBAR -->
-        <nav class="flex items-center justify-between px-10 py-6 border-b border-[#efe5de] bg-[#fffaf6]">
+        <nav class="flex items-center justify-between px-5 sm:px-8 lg:px-10 py-4 lg:py-6 border-b border-[#efe5de] bg-[#fffaf6] sticky top-0 z-50">
 
             <!-- LOGO -->
             <a href="index.html">
 
                 <div>
 
-                    <h1 class="logo-font text-[48px] leading-none text-[#5f4a43] hover:text-[#d89b92] transition">
+                    <h1 class="logo-font text-[32px] sm:text-[40px] lg:text-[48px] leading-none text-[#5f4a43] hover:text-[#d89b92] transition">
                         BloomBox
                     </h1>
 
-                    <p class="text-[10px] text-[#a08d84] mt-1">
+                    <p class="text-[9px] sm:text-[10px] text-[#a08d84] mt-1 hidden sm:block">
                         Custom Gift for Every Special Moment
                     </p>
 
@@ -65,8 +65,8 @@
 
             </a>
 
-            <!-- MENU -->
-            <ul class="flex items-center gap-10 text-[14px]">
+            <!-- MENU (desktop) -->
+            <ul class="hidden md:flex items-center gap-6 lg:gap-10 text-[13px] lg:text-[14px]">
 
                 <li>
                     <a href="index.html" class="hover:text-[#d89b92] transition">
@@ -94,8 +94,8 @@
 
             </ul>
 
-            <!-- ICON -->
-            <div class="flex items-center gap-5 text-[#5f4a43] text-[18px]">
+            <!-- ICON + Hamburger -->
+            <div class="flex items-center gap-4 sm:gap-5 text-[#5f4a43] text-[16px] sm:text-[18px]">
 
                 <a href="catalog.html">
                     <i class="fa-solid fa-magnifying-glass hover:text-[#d89b92] transition"></i>
@@ -105,16 +105,29 @@
                     <i class="fa-solid fa-bag-shopping hover:text-[#d89b92] transition"></i>
                 </a>
 
+                <!-- Hamburger (mobile) -->
+                <button id="menuBtn" class="md:hidden text-[20px]">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
             </div>
 
         </nav>
 
+        <!-- Mobile Menu -->
+        <ul id="mobileMenu" class="hidden md:hidden flex-col gap-1 bg-[#fffaf6] border-b border-[#efe5de] px-5 py-4 text-[14px] text-[#4d3b36]">
+            <li><a href="index.html" class="block py-2 hover:text-[#d89b92] transition">Home</a></li>
+            <li><a href="about.html" class="block py-2 hover:text-[#d89b92] transition">About Us</a></li>
+            <li><a href="catalog.html" class="block py-2 text-[#d89b92] font-medium">Catalog</a></li>
+            <li><a href="contact.html" class="block py-2 hover:text-[#d89b92] transition">Contact</a></li>
+        </ul>
+
         <!-- TITLE -->
-        <section class="px-16 pt-16 pb-20">
+        <section class="px-6 sm:px-10 lg:px-16 pt-10 sm:pt-14 lg:pt-16 pb-16 sm:pb-20">
 
             <div class="text-center">
 
-                <h2 class="title-font text-[56px] text-[#2d2421]">
+                <h2 class="title-font text-[34px] sm:text-[46px] lg:text-[56px] text-[#2d2421]">
                     Katalog Produk
                 </h2>
 
@@ -132,34 +145,34 @@
             </div>
 
             <!-- FILTER -->
-            <div class="flex justify-center flex-wrap gap-5 mt-12">
+            <div class="flex justify-start sm:justify-center flex-nowrap sm:flex-wrap gap-3 sm:gap-5 mt-10 sm:mt-12 overflow-x-auto pb-2 sm:pb-0 -mx-6 sm:mx-0 px-6 sm:px-0">
 
                 <button
-                    class="filter-btn active px-8 py-3 rounded-full bg-[#f4ece6] text-[14px] font-medium transition duration-300"
+                    class="filter-btn active shrink-0 px-6 sm:px-8 py-3 rounded-full bg-[#f4ece6] text-[13px] sm:text-[14px] font-medium transition duration-300"
                     data-filter="all">
                     Semua
                 </button>
 
                 <button
-                    class="filter-btn px-8 py-3 rounded-full bg-[#f4ece6] hover:bg-[#d99891] hover:text-white text-[14px] font-medium transition duration-300"
+                    class="filter-btn shrink-0 px-6 sm:px-8 py-3 rounded-full bg-[#f4ece6] hover:bg-[#d99891] hover:text-white text-[13px] sm:text-[14px] font-medium transition duration-300"
                     data-filter="giftbox">
                     Gift Box
                 </button>
 
                 <button
-                    class="filter-btn px-8 py-3 rounded-full bg-[#f4ece6] hover:bg-[#d99891] hover:text-white text-[14px] font-medium transition duration-300"
+                    class="filter-btn shrink-0 px-6 sm:px-8 py-3 rounded-full bg-[#f4ece6] hover:bg-[#d99891] hover:text-white text-[13px] sm:text-[14px] font-medium transition duration-300"
                     data-filter="bucket">
                     Bucket Bunga
                 </button>
 
                 <button
-                    class="filter-btn px-8 py-3 rounded-full bg-[#f4ece6] hover:bg-[#d99891] hover:text-white text-[14px] font-medium transition duration-300"
+                    class="filter-btn shrink-0 px-6 sm:px-8 py-3 rounded-full bg-[#f4ece6] hover:bg-[#d99891] hover:text-white text-[13px] sm:text-[14px] font-medium transition duration-300"
                     data-filter="gelang">
                     Gelang
                 </button>
 
                 <button
-                    class="filter-btn px-8 py-3 rounded-full bg-[#f4ece6] hover:bg-[#d99891] hover:text-white text-[14px] font-medium transition duration-300"
+                    class="filter-btn shrink-0 px-6 sm:px-8 py-3 rounded-full bg-[#f4ece6] hover:bg-[#d99891] hover:text-white text-[13px] sm:text-[14px] font-medium transition duration-300"
                     data-filter="strap">
                     Phone Strap & Bag Charm
                 </button>
@@ -167,7 +180,7 @@
             </div>
 
             <!-- PRODUCT GRID -->
-            <div class="grid grid-cols-3 gap-10 mt-16">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 lg:gap-10 mt-12 sm:mt-16">
 
                 <!-- 1 GELANG -->
                 <a href="contact.html"
@@ -176,13 +189,13 @@
                     <div class="overflow-hidden">
 
                         <img src="images/gelang1.png" alt=""
-                            class="w-full h-[320px] object-cover group-hover:scale-105 transition duration-500" />
+                            class="w-full h-[240px] sm:h-[280px] lg:h-[320px] object-cover group-hover:scale-105 transition duration-500" />
 
                     </div>
 
-                    <div class="p-7">
+                    <div class="p-6 sm:p-7">
 
-                        <h3 class="text-[26px] font-semibold">
+                        <h3 class="text-[22px] sm:text-[24px] lg:text-[26px] font-semibold">
                             Gelang Handmade
                         </h3>
 
@@ -190,7 +203,7 @@
                             Rp10.000
                         </p>
 
-                        <p class="text-[#7c6d66] text-[15px] leading-7 mt-4">
+                        <p class="text-[#7c6d66] text-[14px] sm:text-[15px] leading-7 mt-4">
                             Gelang handmade aesthetic dengan
                             desain pastel dan lucu.
                         </p>
@@ -204,12 +217,12 @@
 
                     <div class="overflow-hidden">
                         <img src="images/bucketWisuda.png" alt=""
-                            class="w-full h-[320px] object-cover group-hover:scale-105 transition duration-500" />
+                            class="w-full h-[240px] sm:h-[280px] lg:h-[320px] object-cover group-hover:scale-105 transition duration-500" />
                     </div>
 
-                    <div class="p-7">
+                    <div class="p-6 sm:p-7">
 
-                        <h3 class="text-[26px] font-semibold">
+                        <h3 class="text-[22px] sm:text-[24px] lg:text-[26px] font-semibold">
                             Bucket Wisuda
                         </h3>
 
@@ -217,7 +230,7 @@
                             Rp25.000
                         </p>
 
-                        <p class="text-[#7c6d66] text-[15px] leading-7 mt-4">
+                        <p class="text-[#7c6d66] text-[14px] sm:text-[15px] leading-7 mt-4">
                             Bucket boneka wisuda cocok untuk
                             hadiah kelulusan teman atau pasangan.
                         </p>
@@ -233,13 +246,13 @@
                     <div class="overflow-hidden">
 
                         <img src="images/giftbox1.png" alt=""
-                            class="w-full h-[320px] object-cover group-hover:scale-105 transition duration-500" />
+                            class="w-full h-[240px] sm:h-[280px] lg:h-[320px] object-cover group-hover:scale-105 transition duration-500" />
 
                     </div>
 
-                    <div class="p-7">
+                    <div class="p-6 sm:p-7">
 
-                        <h3 class="text-[26px] font-semibold">
+                        <h3 class="text-[22px] sm:text-[24px] lg:text-[26px] font-semibold">
                             Gift Box Standard
                         </h3>
 
@@ -247,7 +260,7 @@
                             Rp35.000
                         </p>
 
-                        <p class="text-[#7c6d66] text-[15px] leading-7 mt-4">
+                        <p class="text-[#7c6d66] text-[14px] sm:text-[15px] leading-7 mt-4">
                             Isi 3 item custom.
                         </p>
 
@@ -260,12 +273,12 @@
 
                     <div class="overflow-hidden">
                         <img src="images/bucket2.png" alt=""
-                            class="w-full h-[320px] object-cover group-hover:scale-105 transition duration-500" />
+                            class="w-full h-[240px] sm:h-[280px] lg:h-[320px] object-cover group-hover:scale-105 transition duration-500" />
                     </div>
 
-                    <div class="p-7">
+                    <div class="p-6 sm:p-7">
 
-                        <h3 class="text-[26px] font-semibold">
+                        <h3 class="text-[22px] sm:text-[24px] lg:text-[26px] font-semibold">
                             Bucket Bunga Kawat Bulu
                         </h3>
 
@@ -273,7 +286,7 @@
                             Rp45.000
                         </p>
 
-                        <p class="text-[#7c6d66] text-[15px] leading-7 mt-4">
+                        <p class="text-[#7c6d66] text-[14px] sm:text-[15px] leading-7 mt-4">
                             Bucket bunga kawat bulu handmade dengan
                             warna pastel yang lucu dan tahan lama.
                         </p>
@@ -287,12 +300,12 @@
 
                     <div class="overflow-hidden">
                         <img src="images/bungaMatahari.png" alt=""
-                            class="w-full h-[320px] object-cover group-hover:scale-105 transition duration-500" />
+                            class="w-full h-[240px] sm:h-[280px] lg:h-[320px] object-cover group-hover:scale-105 transition duration-500" />
                     </div>
 
-                    <div class="p-7">
+                    <div class="p-6 sm:p-7">
 
-                        <h3 class="text-[26px] font-semibold">
+                        <h3 class="text-[22px] sm:text-[24px] lg:text-[26px] font-semibold">
                             Bucket Bunga Matahari
                         </h3>
 
@@ -300,7 +313,7 @@
                             Rp75.000
                         </p>
 
-                        <p class="text-[#7c6d66] text-[15px] leading-7 mt-4">
+                        <p class="text-[#7c6d66] text-[14px] sm:text-[15px] leading-7 mt-4">
                             Bucket bunga matahari dengan nuansa
                             cerah dan elegan untuk berbagai momen.
                         </p>
@@ -316,13 +329,13 @@
                     <div class="overflow-hidden">
 
                         <img src="images/strapBagcharm.png" alt=""
-                            class="w-full h-[320px] object-cover group-hover:scale-105 transition duration-500" />
+                            class="w-full h-[240px] sm:h-[280px] lg:h-[320px] object-cover group-hover:scale-105 transition duration-500" />
 
                     </div>
 
-                    <div class="p-7">
+                    <div class="p-6 sm:p-7">
 
-                        <h3 class="text-[26px] font-semibold">
+                        <h3 class="text-[22px] sm:text-[24px] lg:text-[26px] font-semibold">
                             Phone Strap Jelly
                         </h3>
 
@@ -330,7 +343,7 @@
                             Rp15.000
                         </p>
 
-                        <p class="text-[#7c6d66] text-[15px] leading-7 mt-4">
+                        <p class="text-[#7c6d66] text-[14px] sm:text-[15px] leading-7 mt-4">
                             Strap hp aesthetic dengan beads
                             pastel lucu dan customizable.
                         </p>
@@ -346,13 +359,13 @@
                     <div class="overflow-hidden">
 
                         <img src="images/giftbox.png" alt=""
-                            class="w-full h-[320px] object-cover group-hover:scale-105 transition duration-500" />
+                            class="w-full h-[240px] sm:h-[280px] lg:h-[320px] object-cover group-hover:scale-105 transition duration-500" />
 
                     </div>
 
-                    <div class="p-7">
+                    <div class="p-6 sm:p-7">
 
-                        <h3 class="text-[26px] font-semibold">
+                        <h3 class="text-[22px] sm:text-[24px] lg:text-[26px] font-semibold">
                             Gift Box Medium
                         </h3>
 
@@ -360,7 +373,7 @@
                             Rp75.000
                         </p>
 
-                        <p class="text-[#7c6d66] text-[15px] leading-7 mt-4">
+                        <p class="text-[#7c6d66] text-[14px] sm:text-[15px] leading-7 mt-4">
                             Isi 5 item custom dengan desain
                             aesthetic dan dekorasi premium.
                         </p>
@@ -376,13 +389,13 @@
                     <div class="overflow-hidden">
 
                         <img src="images/gelang.png" alt=""
-                            class="w-full h-[320px] object-cover group-hover:scale-105 transition duration-500" />
+                            class="w-full h-[240px] sm:h-[280px] lg:h-[320px] object-cover group-hover:scale-105 transition duration-500" />
 
                     </div>
 
-                    <div class="p-7">
+                    <div class="p-6 sm:p-7">
 
-                        <h3 class="text-[26px] font-semibold">
+                        <h3 class="text-[22px] sm:text-[24px] lg:text-[26px] font-semibold">
                             Gelang 2
                         </h3>
 
@@ -390,7 +403,7 @@
                             Rp20.000
                         </p>
 
-                        <p class="text-[#7c6d66] text-[15px] leading-7 mt-4">
+                        <p class="text-[#7c6d66] text-[14px] sm:text-[15px] leading-7 mt-4">
                             Gelang .............
                         </p>
 
@@ -405,13 +418,13 @@
                     <div class="overflow-hidden">
 
                         <img src="images/bagcharm3.png" alt=""
-                            class="w-full h-[320px] object-cover group-hover:scale-105 transition duration-500" />
+                            class="w-full h-[240px] sm:h-[280px] lg:h-[320px] object-cover group-hover:scale-105 transition duration-500" />
 
                     </div>
 
-                    <div class="p-7">
+                    <div class="p-6 sm:p-7">
 
-                        <h3 class="text-[26px] font-semibold">
+                        <h3 class="text-[22px] sm:text-[24px] lg:text-[26px] font-semibold">
                             Bag Charm Tali
                         </h3>
 
@@ -419,7 +432,7 @@
                             Rp12.000
                         </p>
 
-                        <p class="text-[#7c6d66] text-[15px] leading-7 mt-4">
+                        <p class="text-[#7c6d66] text-[14px] sm:text-[15px] leading-7 mt-4">
                             Bag charm handmade dengan
                             warna pastel dan desain unik.
                         </p>
@@ -435,13 +448,13 @@
                     <div class="overflow-hidden">
 
                         <img src="images/giftbox1.png" alt=""
-                            class="w-full h-[320px] object-cover group-hover:scale-105 transition duration-500" />
+                            class="w-full h-[240px] sm:h-[280px] lg:h-[320px] object-cover group-hover:scale-105 transition duration-500" />
 
                     </div>
 
-                    <div class="p-7">
+                    <div class="p-6 sm:p-7">
 
-                        <h3 class="text-[26px] font-semibold">
+                        <h3 class="text-[22px] sm:text-[24px] lg:text-[26px] font-semibold">
                             Gift Box Premium
                         </h3>
 
@@ -449,7 +462,7 @@
                             Rp150.000
                         </p>
 
-                        <p class="text-[#7c6d66] text-[15px] leading-7 mt-4">
+                        <p class="text-[#7c6d66] text-[14px] sm:text-[15px] leading-7 mt-4">
                             Isi 8 item premium custom
                             dengan packaging eksklusif.
                         </p>
@@ -506,6 +519,15 @@
 
             });
 
+        });
+
+        // Mobile menu
+        const menuBtn = document.getElementById("menuBtn");
+        const mobileMenu = document.getElementById("mobileMenu");
+
+        menuBtn.addEventListener("click", () => {
+            mobileMenu.classList.toggle("hidden");
+            mobileMenu.classList.toggle("flex");
         });
 
     </script>

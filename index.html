@@ -42,29 +42,29 @@
 <body class="bg-[#fffaf6] text-[#4d3b36]">
 
     <!-- CONTAINER -->
-    <div class="w-full min-h-screen bg-[#fffaf6]">
+    <div class="w-full min-h-screen bg-[#fffaf6] overflow-x-hidden">
 
         <!-- NAVBAR -->
         <nav
-            class="flex items-center justify-between px-10 py-6 border-b border-[#efe5de] sticky top-0 bg-[#fffaf6] z-50">
+            class="flex items-center justify-between px-5 sm:px-8 lg:px-10 py-4 lg:py-6 border-b border-[#efe5de] sticky top-0 bg-[#fffaf6] z-50">
 
             <!-- Logo -->
             <a href="index.html">
 
                 <div>
-                    <h1 class="logo-font text-[48px] leading-none text-[#5f4a43] hover:text-[#d89b92] transition">
+                    <h1 class="logo-font text-[32px] sm:text-[40px] lg:text-[48px] leading-none text-[#5f4a43] hover:text-[#d89b92] transition">
                         BloomBox
                     </h1>
 
-                    <p class="text-[10px] text-[#a08d84] mt-1">
+                    <p class="text-[9px] sm:text-[10px] text-[#a08d84] mt-1 hidden sm:block">
                         Custom Gift for Every Special Moment
                     </p>
                 </div>
 
             </a>
 
-            <!-- Menu -->
-            <ul class="flex items-center gap-10 text-[14px] text-[#4d3b36]">
+            <!-- Menu (desktop) -->
+            <ul class="hidden md:flex items-center gap-6 lg:gap-10 text-[13px] lg:text-[14px] text-[#4d3b36]">
 
                 <li>
                     <a href="index.html" class="text-[#d89b92] font-medium">
@@ -92,8 +92,8 @@
 
             </ul>
 
-            <!-- Icons -->
-            <div class="flex items-center gap-5 text-[#5f4a43] text-[18px]">
+            <!-- Icons + Hamburger -->
+            <div class="flex items-center gap-4 sm:gap-5 text-[#5f4a43] text-[16px] sm:text-[18px]">
 
                 <!-- Search -->
                 <a href="catalog.html">
@@ -105,35 +105,48 @@
                     <i class="fa-solid fa-bag-shopping cursor-pointer hover:text-[#d89b92] transition"></i>
                 </a>
 
+                <!-- Hamburger (mobile) -->
+                <button id="menuBtn" class="md:hidden text-[20px]">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
             </div>
 
         </nav>
 
+        <!-- Mobile Menu -->
+        <ul id="mobileMenu" class="hidden md:hidden flex-col gap-1 bg-[#fffaf6] border-b border-[#efe5de] px-5 py-4 text-[14px] text-[#4d3b36]">
+            <li><a href="index.html" class="block py-2 text-[#d89b92] font-medium">Home</a></li>
+            <li><a href="about.html" class="block py-2 hover:text-[#d89b92] transition">About Us</a></li>
+            <li><a href="catalog.html" class="block py-2 hover:text-[#d89b92] transition">Catalog</a></li>
+            <li><a href="contact.html" class="block py-2 hover:text-[#d89b92] transition">Contact</a></li>
+        </ul>
+
         <!-- HERO SECTION -->
         <section class="relative overflow-visible">
 
-            <div class="flex items-center justify-between px-14 pt-14 pb-24">
+            <div class="flex flex-col lg:flex-row items-center justify-between px-6 sm:px-10 lg:px-14 pt-8 sm:pt-10 lg:pt-14 pb-20 sm:pb-24 gap-10 lg:gap-6">
 
                 <!-- LEFT -->
-                <div class="w-1/2">
+                <div class="w-full lg:w-1/2 text-center lg:text-left">
 
-                    <h1 class="logo-font text-[110px] leading-none text-[#1f1b1a]">
+                    <h1 class="logo-font text-[56px] sm:text-[80px] lg:text-[110px] leading-none text-[#1f1b1a]">
                         BloomBox
                     </h1>
 
-                    <h2 class="title-font text-[54px] leading-[70px] mt-2 text-[#2d2421]">
-                        Custom Gift for <br>
+                    <h2 class="title-font text-[28px] sm:text-[38px] lg:text-[54px] leading-[1.3] lg:leading-[70px] mt-2 text-[#2d2421]">
+                        Custom Gift for
                         Every Special Moment
                     </h2>
 
-                    <p class="mt-6 text-[#7b6d67] text-[17px] leading-8 w-[520px]">
+                    <p class="mt-6 text-[#7b6d67] text-[15px] sm:text-[17px] leading-7 sm:leading-8 w-full max-w-[520px] mx-auto lg:mx-0">
                         Handmade custom gift box dengan konsep
                         mix and match. Pilih isi hadiah sesuai
                         keinginanmu untuk orang tersayang.
                     </p>
 
                     <!-- BUTTON -->
-                    <div class="flex gap-5 mt-10">
+                    <div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-4 sm:gap-5 mt-8 sm:mt-10">
                         <a href="contact.html"
                             class="bg-[#d99891] hover:bg-[#ca8882] transition duration-300 text-white px-8 py-4 rounded-xl text-[14px] font-medium shadow-sm inline-block">
                             ORDER NOW
@@ -147,18 +160,18 @@
                 </div>
 
                 <!-- RIGHT -->
-                <div class="w-1/2 flex justify-end">
+                <div class="w-full lg:w-1/2 flex justify-center lg:justify-end">
 
-                    <div class="relative">
+                    <div class="relative w-full max-w-[420px] sm:max-w-[500px] lg:max-w-[650px]">
 
                         <!-- Background Blur -->
                         <div
-                            class="absolute -top-8 -right-8 w-[550px] h-[550px] bg-[#f3e1d7] rounded-full blur-3xl opacity-50 pointer-events-none">
+                            class="absolute -top-8 -right-8 w-[70%] h-[70%] bg-[#f3e1d7] rounded-full blur-3xl opacity-50 pointer-events-none">
                         </div>
 
                         <!-- Main Image -->
                         <img src="images/giftbox.png" alt="Gift Box"
-                            class="relative z-10 w-[650px] rounded-bl-[120px] rounded-tr-[30px] rounded-br-[30px] rounded-tl-[30px] object-cover shadow-xl hover:scale-[1.02] transition duration-500" />
+                            class="relative z-10 w-full rounded-bl-[80px] sm:rounded-bl-[120px] rounded-tr-[30px] rounded-br-[30px] rounded-tl-[30px] object-cover shadow-xl hover:scale-[1.02] transition duration-500" />
 
                     </div>
 
@@ -180,12 +193,12 @@
         </section>
 
         <!-- FEATURES -->
-        <section class="grid grid-cols-5 gap-5 px-14 py-10 bg-[#fffaf6]">
+        <section class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-5 sm:gap-6 px-6 sm:px-10 lg:px-14 py-10 bg-[#fffaf6]">
 
             <div class="flex items-center gap-3 hover:translate-y-[-3px] transition">
 
                 <div
-                    class="w-11 h-11 rounded-full border border-[#efc9c2] flex items-center justify-center text-[#d99891]">
+                    class="w-11 h-11 shrink-0 rounded-full border border-[#efc9c2] flex items-center justify-center text-[#d99891]">
                     <i class="fa-regular fa-heart"></i>
                 </div>
 
@@ -204,7 +217,7 @@
             <div class="flex items-center gap-3 hover:translate-y-[-3px] transition">
 
                 <div
-                    class="w-11 h-11 rounded-full border border-[#efc9c2] flex items-center justify-center text-[#d99891]">
+                    class="w-11 h-11 shrink-0 rounded-full border border-[#efc9c2] flex items-center justify-center text-[#d99891]">
                     <i class="fa-solid fa-gift"></i>
                 </div>
 
@@ -223,7 +236,7 @@
             <div class="flex items-center gap-3 hover:translate-y-[-3px] transition">
 
                 <div
-                    class="w-11 h-11 rounded-full border border-[#efc9c2] flex items-center justify-center text-[#d99891]">
+                    class="w-11 h-11 shrink-0 rounded-full border border-[#efc9c2] flex items-center justify-center text-[#d99891]">
                     <i class="fa-solid fa-box"></i>
                 </div>
 
@@ -242,7 +255,7 @@
             <div class="flex items-center gap-3 hover:translate-y-[-3px] transition">
 
                 <div
-                    class="w-11 h-11 rounded-full border border-[#efc9c2] flex items-center justify-center text-[#d99891]">
+                    class="w-11 h-11 shrink-0 rounded-full border border-[#efc9c2] flex items-center justify-center text-[#d99891]">
                     <i class="fa-solid fa-ribbon"></i>
                 </div>
 
@@ -261,7 +274,7 @@
             <div class="flex items-center gap-3 hover:translate-y-[-3px] transition">
 
                 <div
-                    class="w-11 h-11 rounded-full border border-[#efc9c2] flex items-center justify-center text-[#d99891]">
+                    class="w-11 h-11 shrink-0 rounded-full border border-[#efc9c2] flex items-center justify-center text-[#d99891]">
                     <i class="fa-regular fa-calendar"></i>
                 </div>
 
@@ -280,19 +293,19 @@
         </section>
 
         <!-- CATEGORY -->
-        <section class="px-14 pb-16">
+        <section class="px-6 sm:px-10 lg:px-14 pb-16">
 
             <!-- Title -->
             <div class="text-center">
 
-                <h2 class="title-font text-[42px] text-[#2d2421]">
+                <h2 class="title-font text-[30px] sm:text-[36px] lg:text-[42px] text-[#2d2421]">
                     Kategori Produk
                 </h2>
 
             </div>
 
             <!-- Card -->
-            <div class="grid grid-cols-4 gap-8 mt-12">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-8 mt-10 sm:mt-12">
 
                 <!-- CARD 1 -->
                 <a href="catalog.html" class="text-center group">
@@ -300,15 +313,15 @@
                     <div class="bg-[#f7ede7] rounded-[20px] overflow-hidden">
 
                         <img src="images/giftbox1.png" alt=""
-                            class="w-full h-[240px] object-cover group-hover:scale-105 transition duration-300" />
+                            class="w-full h-[150px] sm:h-[200px] lg:h-[240px] object-cover group-hover:scale-105 transition duration-300" />
 
                     </div>
 
-                    <h3 class="mt-4 text-[17px] font-medium group-hover:text-[#d99891] transition">
+                    <h3 class="mt-3 sm:mt-4 text-[14px] sm:text-[17px] font-medium group-hover:text-[#d99891] transition">
                         Gift Box
                     </h3>
 
-                    <p class="text-[#8b7a73] text-[14px] mt-1">
+                    <p class="text-[#8b7a73] text-[12px] sm:text-[14px] mt-1">
                         Mulai dari Rp50.000
                     </p>
 
@@ -320,15 +333,15 @@
                     <div class="bg-[#f7ede7] rounded-[20px] overflow-hidden">
 
                         <img src="images/bungaMatahari.png" alt=""
-                            class="w-full h-[240px] object-cover group-hover:scale-105 transition duration-300" />
+                            class="w-full h-[150px] sm:h-[200px] lg:h-[240px] object-cover group-hover:scale-105 transition duration-300" />
 
                     </div>
 
-                    <h3 class="mt-4 text-[17px] font-medium group-hover:text-[#d99891] transition">
+                    <h3 class="mt-3 sm:mt-4 text-[14px] sm:text-[17px] font-medium group-hover:text-[#d99891] transition">
                         Bucket Bunga
                     </h3>
 
-                    <p class="text-[#8b7a73] text-[14px] mt-1">
+                    <p class="text-[#8b7a73] text-[12px] sm:text-[14px] mt-1">
                         Mulai dari Rp25.000
                     </p>
 
@@ -340,15 +353,15 @@
                     <div class="bg-[#f7ede7] rounded-[20px] overflow-hidden">
 
                         <img src="images/gelang1.png" alt=""
-                            class="w-full h-[240px] object-cover group-hover:scale-105 transition duration-300" />
+                            class="w-full h-[150px] sm:h-[200px] lg:h-[240px] object-cover group-hover:scale-105 transition duration-300" />
 
                     </div>
 
-                    <h3 class="mt-4 text-[17px] font-medium group-hover:text-[#d99891] transition">
+                    <h3 class="mt-3 sm:mt-4 text-[14px] sm:text-[17px] font-medium group-hover:text-[#d99891] transition">
                         Gelang Handmade
                     </h3>
 
-                    <p class="text-[#8b7a73] text-[14px] mt-1">
+                    <p class="text-[#8b7a73] text-[12px] sm:text-[14px] mt-1">
                         Mulai dari Rp10.000
                     </p>
 
@@ -360,15 +373,15 @@
                     <div class="bg-[#f7ede7] rounded-[20px] overflow-hidden">
 
                         <img src="images/strapBagcharm.png" alt=""
-                            class="w-full h-[240px] object-cover group-hover:scale-105 transition duration-300" />
+                            class="w-full h-[150px] sm:h-[200px] lg:h-[240px] object-cover group-hover:scale-105 transition duration-300" />
 
                     </div>
 
-                    <h3 class="mt-4 text-[17px] font-medium group-hover:text-[#d99891] transition">
+                    <h3 class="mt-3 sm:mt-4 text-[14px] sm:text-[17px] font-medium group-hover:text-[#d99891] transition">
                         Phone Strap & Bag Charm
                     </h3>
 
-                    <p class="text-[#8b7a73] text-[14px] mt-1">
+                    <p class="text-[#8b7a73] text-[12px] sm:text-[14px] mt-1">
                         Mulai dari Rp15.000
                     </p>
 
@@ -377,10 +390,10 @@
             </div>
 
             <!-- BUTTON -->
-            <div class="flex justify-center mt-12">
+            <div class="flex justify-center mt-10 sm:mt-12">
 
                 <a href="catalog.html"
-                    class="bg-[#d99891] hover:bg-[#ca8882] transition text-white px-10 py-4 rounded-xl text-[14px] font-medium inline-block">
+                    class="bg-[#d99891] hover:bg-[#ca8882] transition text-white px-8 sm:px-10 py-4 rounded-xl text-[13px] sm:text-[14px] font-medium inline-block">
                     LIHAT SEMUA PRODUK
                 </a>
 
@@ -389,6 +402,16 @@
         </section>
 
     </div>
+
+    <script>
+        const menuBtn = document.getElementById("menuBtn");
+        const mobileMenu = document.getElementById("mobileMenu");
+
+        menuBtn.addEventListener("click", () => {
+            mobileMenu.classList.toggle("hidden");
+            mobileMenu.classList.toggle("flex");
+        });
+    </script>
 
 </body>
 

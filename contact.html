@@ -40,21 +40,21 @@
 <body class="text-[#4d3b36]">
 
     <!-- CONTAINER -->
-    <div class="w-full min-h-screen bg-[#fffaf6]">
+    <div class="w-full min-h-screen bg-[#fffaf6] overflow-x-hidden">
 
         <!-- NAVBAR -->
-        <nav class="flex items-center justify-between px-10 py-6 border-b border-[#efe5de] bg-[#fffaf6]">
+        <nav class="flex items-center justify-between px-5 sm:px-8 lg:px-10 py-4 lg:py-6 border-b border-[#efe5de] bg-[#fffaf6] sticky top-0 z-50">
 
             <!-- LOGO -->
             <a href="index.html">
 
                 <div>
 
-                    <h1 class="logo-font text-[48px] leading-none text-[#5f4a43] hover:text-[#d89b92] transition">
+                    <h1 class="logo-font text-[32px] sm:text-[40px] lg:text-[48px] leading-none text-[#5f4a43] hover:text-[#d89b92] transition">
                         BloomBox
                     </h1>
 
-                    <p class="text-[10px] text-[#a08d84] mt-1">
+                    <p class="text-[9px] sm:text-[10px] text-[#a08d84] mt-1 hidden sm:block">
                         Custom Gift for Every Special Moment
                     </p>
 
@@ -62,8 +62,8 @@
 
             </a>
 
-            <!-- MENU -->
-            <ul class="flex items-center gap-10 text-[14px]">
+            <!-- MENU (desktop) -->
+            <ul class="hidden md:flex items-center gap-6 lg:gap-10 text-[13px] lg:text-[14px]">
 
                 <li>
                     <a href="index.html" class="hover:text-[#d89b92] transition">
@@ -91,8 +91,8 @@
 
             </ul>
 
-            <!-- ICON -->
-            <div class="flex items-center gap-5 text-[#5f4a43] text-[18px]">
+            <!-- ICON + Hamburger -->
+            <div class="flex items-center gap-4 sm:gap-5 text-[#5f4a43] text-[16px] sm:text-[18px]">
 
                 <!-- Search -->
                 <a href="catalog.html">
@@ -104,17 +104,30 @@
                     <i class="fa-solid fa-bag-shopping hover:text-[#d89b92] transition"></i>
                 </a>
 
+                <!-- Hamburger (mobile) -->
+                <button id="menuBtn" class="md:hidden text-[20px]">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
             </div>
 
         </nav>
 
+        <!-- Mobile Menu -->
+        <ul id="mobileMenu" class="hidden md:hidden flex-col gap-1 bg-[#fffaf6] border-b border-[#efe5de] px-5 py-4 text-[14px] text-[#4d3b36]">
+            <li><a href="index.html" class="block py-2 hover:text-[#d89b92] transition">Home</a></li>
+            <li><a href="about.html" class="block py-2 hover:text-[#d89b92] transition">About Us</a></li>
+            <li><a href="catalog.html" class="block py-2 hover:text-[#d89b92] transition">Catalog</a></li>
+            <li><a href="contact.html" class="block py-2 text-[#d89b92] font-medium">Contact</a></li>
+        </ul>
+
         <!-- CONTACT SECTION -->
-        <section class="px-16 pt-0 pb-16">
+        <section class="px-6 sm:px-10 lg:px-16 pt-0 pb-14 sm:pb-16">
 
             <!-- TITLE -->
-            <div class="text-center">
+            <div class="text-center pt-10 sm:pt-0">
 
-                <h2 class="title-font text-[56px] text-[#2d2421]">
+                <h2 class="title-font text-[34px] sm:text-[46px] lg:text-[56px] text-[#2d2421]">
                     Hubungi Kami
                 </h2>
 
@@ -129,17 +142,17 @@
 
                 </div>
 
-                <p class="text-[#7d6d67] mt-6 text-[18px]">
+                <p class="text-[#7d6d67] mt-6 text-[15px] sm:text-[18px]">
                     Yuk, konsultasi atau pesan gift box impianmu!
                 </p>
 
             </div>
 
             <!-- CONTENT -->
-            <div class="grid grid-cols-2 gap-16 mt-16 items-center">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 mt-12 sm:mt-16 items-center">
 
                 <!-- LEFT -->
-                <div class="space-y-10">
+                <div class="space-y-8 sm:space-y-10">
 
                     <!-- WHATSAPP -->
                     <a
@@ -148,7 +161,7 @@
                         class="flex items-start gap-5 group"
                     >
 
-                        <div class="w-14 h-14 rounded-full bg-[#ebf9ef] flex items-center justify-center text-[#53b86b] text-[24px]">
+                        <div class="w-14 h-14 shrink-0 rounded-full bg-[#ebf9ef] flex items-center justify-center text-[#53b86b] text-[24px]">
 
                             <i class="fa-brands fa-whatsapp"></i>
 
@@ -156,11 +169,11 @@
 
                         <div>
 
-                            <h3 class="text-[20px] font-semibold group-hover:text-[#d99891] transition">
+                            <h3 class="text-[18px] sm:text-[20px] font-semibold group-hover:text-[#d99891] transition">
                                 WhatsApp
                             </h3>
 
-                            <p class="text-[#7d6d67] mt-1 text-[16px]">
+                            <p class="text-[#7d6d67] mt-1 text-[15px] sm:text-[16px]">
                                 089646613903
                             </p>
 
@@ -175,7 +188,7 @@
                         class="flex items-start gap-5 group"
                     >
 
-                        <div class="w-14 h-14 rounded-full bg-[#fff0f6] flex items-center justify-center text-[#d95f9a] text-[24px]">
+                        <div class="w-14 h-14 shrink-0 rounded-full bg-[#fff0f6] flex items-center justify-center text-[#d95f9a] text-[24px]">
 
                             <i class="fa-brands fa-instagram"></i>
 
@@ -183,11 +196,11 @@
 
                         <div>
 
-                            <h3 class="text-[20px] font-semibold group-hover:text-[#d99891] transition">
+                            <h3 class="text-[18px] sm:text-[20px] font-semibold group-hover:text-[#d99891] transition">
                                 Instagram
                             </h3>
 
-                            <p class="text-[#7d6d67] mt-1 text-[16px]">
+                            <p class="text-[#7d6d67] mt-1 text-[15px] sm:text-[16px]">
                                 @bloombox.gift
                             </p>
 
@@ -202,7 +215,7 @@
                         class="flex items-start gap-5 group"
                     >
 
-                        <div class="w-14 h-14 rounded-full bg-[#f5f5f5] flex items-center justify-center text-black text-[22px]">
+                        <div class="w-14 h-14 shrink-0 rounded-full bg-[#f5f5f5] flex items-center justify-center text-black text-[22px]">
 
                             <i class="fa-brands fa-tiktok"></i>
 
@@ -210,11 +223,11 @@
 
                         <div>
 
-                            <h3 class="text-[20px] font-semibold group-hover:text-[#d99891] transition">
+                            <h3 class="text-[18px] sm:text-[20px] font-semibold group-hover:text-[#d99891] transition">
                                 TikTok
                             </h3>
 
-                            <p class="text-[#7d6d67] mt-1 text-[16px]">
+                            <p class="text-[#7d6d67] mt-1 text-[15px] sm:text-[16px]">
                                 @bloombox.gift
                             </p>
 
@@ -225,7 +238,7 @@
                     <!-- LOCATION -->
                     <div class="flex items-start gap-5">
 
-                        <div class="w-14 h-14 rounded-full bg-[#fff3f0] flex items-center justify-center text-[#d99891] text-[22px]">
+                        <div class="w-14 h-14 shrink-0 rounded-full bg-[#fff3f0] flex items-center justify-center text-[#d99891] text-[22px]">
 
                             <i class="fa-solid fa-location-dot"></i>
 
@@ -233,11 +246,11 @@
 
                         <div>
 
-                            <h3 class="text-[20px] font-semibold">
+                            <h3 class="text-[18px] sm:text-[20px] font-semibold">
                                 Lokasi
                             </h3>
 
-                            <p class="text-[#7d6d67] mt-1 text-[16px]">
+                            <p class="text-[#7d6d67] mt-1 text-[15px] sm:text-[16px]">
                                 Bandung, Indonesia
                             </p>
 
@@ -248,13 +261,13 @@
                 </div>
 
                 <!-- RIGHT CARD -->
-                <div class="bg-[#f9efe8] rounded-[35px] px-12 py-12 text-center shadow-sm">
+                <div class="bg-[#f9efe8] rounded-[35px] px-8 sm:px-10 lg:px-12 py-10 sm:py-12 text-center shadow-sm">
 
-                    <h2 class="title-font text-[42px] text-[#2d2421]">
+                    <h2 class="title-font text-[30px] sm:text-[36px] lg:text-[42px] text-[#2d2421]">
                         Order Sekarang
                     </h2>
 
-                    <p class="text-[#7d6d67] mt-5 text-[17px] leading-8">
+                    <p class="text-[#7d6d67] mt-5 text-[15px] sm:text-[17px] leading-7 sm:leading-8">
                         Klik tombol di bawah untuk memesan
                         melalui WhatsApp
                     </p>
@@ -263,7 +276,7 @@
                     <a
                         href="https://wa.me/6289646613903"
                         target="_blank"
-                        class="inline-flex items-center gap-3 bg-[#d99891] hover:bg-[#ca8882] transition duration-300 text-white px-10 py-4 rounded-xl mt-10 text-[16px] font-medium shadow-sm"
+                        class="inline-flex items-center gap-3 bg-[#d99891] hover:bg-[#ca8882] transition duration-300 text-white px-8 sm:px-10 py-4 rounded-xl mt-8 sm:mt-10 text-[15px] sm:text-[16px] font-medium shadow-sm"
                     >
 
                         <i class="fa-brands fa-whatsapp text-[20px]"></i>
@@ -279,6 +292,16 @@
         </section>
 
     </div>
+
+    <script>
+        const menuBtn = document.getElementById("menuBtn");
+        const mobileMenu = document.getElementById("mobileMenu");
+
+        menuBtn.addEventListener("click", () => {
+            mobileMenu.classList.toggle("hidden");
+            mobileMenu.classList.toggle("flex");
+        });
+    </script>
 
 </body>
 </html>
